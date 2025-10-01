@@ -1,3 +1,6 @@
+# DEPRECATED PACKAGE
+### DONT USE PLLLLLLLLLLLLLLLEASE
+
 # RRRR Language Interpreter (TypeScript)
 
 This project is a TypeScript/Node.js implementation of the RRRR language interpreter.  
