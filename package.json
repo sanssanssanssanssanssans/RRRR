@@ -1,0 +1,32 @@
+{
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "readline": "^1.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.1"
+  },
+  "name": "rrrrlang",
+  "version": "1.0.0",
+  "description": "Rlang",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/Runner.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanssanssanssanssanssans/RRRR.git"
+  },
+  "keywords": [
+    "Rlang",
+    "programminglanguage"
+  ],
+  "author": "hexagonize00",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/sanssanssanssanssanssans/RRRR/issues"
+  },
+  "homepage": "https://github.com/sanssanssanssanssanssans/RRRR#readme"
+}
